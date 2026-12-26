@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width">
+<title>Política de privacidad de Torvis</title>
+<meta name="description" content="Qué datos de Google usa Torvis, para qué, a quién llegan, qué se guarda y cómo borrarlo.">
+<link rel="icon" href="../icono.png">
+<link rel="stylesheet" href="../estilo.css">
+</head>
+<body>
+<header><a class="marca" href="../">Torvis</a><a href="../">Inicio</a><a href="./" aria-current="page">Política de privacidad</a></header>
+<main>
+<h1>Política de privacidad</h1>
+<p class="fecha">En vigor desde el 26 de diciembre de 2026.</p>
+<div class="aviso"><p><strong>En resumen:</strong> Torvis funciona en tu equipo y no tiene servidores propios. Quien lo desarrolla no recibe tus correos, archivos ni eventos. Lo que Torvis lee para ayudarte sí llega a la IA que tú elegiste y, según tus ajustes, a Claude o a una voz en la nube.</p></div>
+
+<h2>Qué datos de Google usa</h2>
+<p>Solo si conectas tu cuenta. Google te enseña los permisos antes de aceptar, y dependen del nivel que elijas:</p>
+<div class="tabla"><table>
+<thead><tr><th>Nivel</th><th>Gmail</th><th>Drive, Documentos, Calendar, Hojas y Tasks</th></tr></thead>
+<tbody>
+<tr><td><strong>Leer</strong> (de serie)</td><td>Leer</td><td>Leer</td></tr>
+<tr><td><strong>Organizar</strong></td><td>Leer, etiquetar y cambiar mensajes</td><td>Leer</td></tr>
+<tr><td><strong>Borradores</strong></td><td>Lo anterior y crear borradores</td><td>Leer, crear y modificar</td></tr>
+<tr><td><strong>Enviar</strong></td><td>Lo anterior y enviar</td><td>Leer, crear y modificar</td></tr>
+</tbody></table></div>
+<p>En todos los niveles recibe también tu dirección de correo y tu perfil básico, para saber qué cuenta está conectada.</p>
+
+<h2>Para qué los usa</h2>
+<ul>
+<li><strong>Cuando se lo pides:</strong> buscar o leer correos, documentos, eventos y tareas y, si diste permiso, crearlos o cambiarlos.</li>
+<li><strong>Agenda:</strong> mientras Google está conectado, consulta tus calendarios cada cierto tiempo, sin que lo pidas. Así sabe qué tienes hoy y esta semana.</li>
+<li><strong>Correos importantes:</strong> al preparar el resumen del día mira hasta 25 correos sin leer de los últimos dos días. Usa solo el remitente, el asunto y el fragmento corto que da Gmail. Se apaga en Ajustes → Asistente.</li>
+</ul>
+<p>No los usa para publicidad ni para crear perfiles, y no los vende.</p>
+
+<h2>A quién llegan</h2>
+<ul>
+<li><strong>A la IA que elegiste,</strong> por ejemplo Claude, ChatGPT o Gemini: tus órdenes, lo que Torvis lee para cumplirlas y un resumen de tu agenda de la semana, que acompaña a cada orden. Con un modelo que funciona en tu equipo, como los de Ollama, esas órdenes y lo que lee no salen de él.</li>
+<li><strong>A Claude, de Anthropic,</strong> para elegir los correos importantes del resumen del día: remitente, asunto y fragmento. Ocurre aunque hayas elegido otra IA, también una que funcione en tu equipo, si tienes Claude Code instalado. Sin Claude Code, o con ese aviso apagado, no se hace.</li>
+<li><strong>A la voz en la nube,</strong> solo si eliges Azure o ElevenLabs: el texto que Torvis dice en voz alta, que puede incluir datos de un correo o de tu agenda. La voz de serie, Piper, funciona en tu equipo.</li>
+</ul>
+<p>Cada servicio trata esos datos según sus propias condiciones y según tu cuenta con él. Algunos pueden usar las conversaciones para mejorar sus modelos: revísalo en sus ajustes antes de conectar Google.</p>
+<p>Quien desarrolla Torvis no recibe esos datos. Google sí le muestra estadísticas generales de uso de la aplicación, sin el contenido de tu cuenta.</p>
+
+<h2>Qué se guarda en tu equipo</h2>
+<ul>
+<li><strong>La sesión de Google,</strong> en el llavero del sistema. Torvis nunca ve tu contraseña. Mientras usa las herramientas de Google hay una copia temporal en una carpeta privada, que se borra al terminar.</li>
+<li><strong>Tus próximos eventos,</strong> unos 60 días, en el archivo <code>calendario.json</code>.</li>
+<li><strong>El historial de órdenes y respuestas,</strong> que puede incluir lo que Torvis te contó de un correo o de un evento. Conserva las últimas miles de órdenes y se puede desactivar.</li>
+<li><strong>El registro, las notas y la memoria de Torvis,</strong> que también pueden contener parte de sus respuestas o lo que le pidas recordar.</li>
+<li><strong>Los archivos que pidas guardar,</strong> como un adjunto.</li>
+</ul>
+<p>El programa de la IA que uses, como Claude Code, puede guardar además su propia copia de las conversaciones.</p>
+
+<h2>Cómo protege tu cuenta</h2>
+<ul>
+<li>La conexión con Google va cifrada.</li>
+<li>Antes de enviar un correo o borrar un evento, Torvis te pregunta. Si activas «No preguntar nunca», deja de hacerlo.</li>
+<li>No comparte archivos de Drive ni cambia quién puede verlos.</li>
+</ul>
+
+<h2>Cómo desconectar y borrar</h2>
+<ol>
+<li>En Torvis, desconecta Google en Ajustes, o con <code>torvis --desconectar google</code>. Se borra la sesión de tu equipo y se pide a Google que la anule.</li>
+<li>Para comprobarlo, o si no tenías internet, quita Torvis en <a href="https://myaccount.google.com/connections">las conexiones de tu cuenta de Google</a>.</li>
+<li>Desconectar no borra lo que ya estaba guardado. Para eliminar la agenda, el historial, el registro y la memoria, cierra Torvis y borra su carpeta: <code>~/.local/state/torvis</code> en Linux o <code>%LOCALAPPDATA%\torvis</code> en Windows, donde también están las voces.</li>
+<li>Lo que ya recibió la IA o la voz en la nube se borra en ese servicio.</li>
+</ol>
+
+<h2>Uso limitado de los datos de Google</h2>
+<p>El uso que hace Torvis de la información recibida de las API de Google, y su transferencia a otras aplicaciones, se ajusta a la <a href="https://developers.google.com/terms/api-services-user-data-policy">Política de Datos de Usuario de los Servicios de API de Google</a>, incluidos los requisitos de uso limitado. Quien desarrolla Torvis no usa esos datos para entrenar modelos de IA.</p>
+
+<h2>Esta página</h2>
+<p>No usa cookies ni herramientas de seguimiento. Está alojada en GitHub Pages, y GitHub puede registrar datos técnicos de la visita, como la dirección IP.</p>
+
+<h2>Cambios y contacto</h2>
+<p>Si Torvis empieza a tratar los datos de otra forma, esta política se actualizará antes, con su nueva fecha.</p>
+<p>Para preguntas, escribe en <a href="https://github.com/TomyJC/torvis/issues">la página de contacto</a>. Es pública: no incluyas correos, documentos ni otros datos personales.</p>
+</main>
+<footer><a href="../">Inicio</a> · <a href="https://github.com/TomyJC/torvis/issues">Contacto</a><br>Torvis es un proyecto independiente, sin relación con Google.</footer>
+</body>
+</html>
