@@ -12,8 +12,8 @@
 <header><a class="marca" href="../">Torvis</a><a href="../">Inicio</a><a href="./" aria-current="page">Política de privacidad</a></header>
 <main>
 <h1>Política de privacidad</h1>
-<p class="fecha">En vigor desde el 26 de diciembre de 2026.</p>
-<div class="aviso"><p><strong>En resumen:</strong> Torvis funciona en tu equipo y no tiene servidores propios. Quien lo desarrolla no recibe tus correos, archivos ni eventos. Lo que Torvis lee para ayudarte sí llega a la IA que tú elegiste y, según tus ajustes, a Claude o a una voz en la nube.</p></div>
+<p class="fecha">En vigor desde el 27 de diciembre de 2026.</p>
+<div class="aviso"><p><strong>En resumen:</strong> Torvis funciona en tu equipo y no tiene servidores propios. Quien lo desarrolla no recibe tus correos, archivos ni eventos. Lo que Torvis lee para ayudarte sí llega a la IA que tú elegiste y, si la activas, a una voz en la nube.</p></div>
 
 <h2>Qué datos de Google usa</h2>
 <p>Solo si conectas tu cuenta. Google te enseña los permisos antes de aceptar, y dependen del nivel que elijas:</p>
@@ -38,7 +38,7 @@
 <h2>A quién llegan</h2>
 <ul>
 <li><strong>A la IA que elegiste,</strong> por ejemplo Claude, ChatGPT o Gemini: tus órdenes, lo que Torvis lee para cumplirlas y un resumen de tu agenda de la semana, que acompaña a cada orden. Con un modelo que funciona en tu equipo, como los de Ollama, esas órdenes y lo que lee no salen de él.</li>
-<li><strong>A Claude, de Anthropic,</strong> para elegir los correos importantes del resumen del día: remitente, asunto y fragmento. Ocurre aunque hayas elegido otra IA, también una que funcione en tu equipo, si tienes Claude Code instalado. Sin Claude Code, o con ese aviso apagado, no se hace.</li>
+<li><strong>A esa misma IA,</strong> para elegir los correos importantes del resumen del día: remitente, asunto y fragmento, sin que lo pidas cada vez. No se envían a ninguna otra, y con un modelo que funciona en tu equipo no salen de él. Con ese aviso apagado, no se hace.</li>
 <li><strong>A la voz en la nube,</strong> solo si eliges Azure o ElevenLabs: el texto que Torvis dice en voz alta, que puede incluir datos de un correo o de tu agenda. La voz de serie, Piper, funciona en tu equipo.</li>
 </ul>
 <p>Cada servicio trata esos datos según sus propias condiciones y según tu cuenta con él. Algunos pueden usar las conversaciones para mejorar sus modelos: revísalo en sus ajustes antes de conectar Google.</p>
@@ -63,9 +63,9 @@
 
 <h2>Cómo desconectar y borrar</h2>
 <ol>
-<li>En Torvis, desconecta Google en Ajustes, o con <code>torvis --desconectar google</code>. Se borra la sesión de tu equipo y se pide a Google que la anule.</li>
+<li>En Torvis, desconecta Google en Ajustes, o con <code>torvis --desconectar google</code>. Se borran la sesión y la agenda guardadas en tu equipo, y se pide a Google que anule el acceso.</li>
 <li>Para comprobarlo, o si no tenías internet, quita Torvis en <a href="https://myaccount.google.com/connections">las conexiones de tu cuenta de Google</a>.</li>
-<li>Desconectar no borra lo que ya estaba guardado. Para eliminar la agenda, el historial, el registro y la memoria, cierra Torvis y borra su carpeta: <code>~/.local/state/torvis</code> en Linux o <code>%LOCALAPPDATA%\torvis</code> en Windows, donde también están las voces.</li>
+<li>Desconectar no borra lo demás que ya estaba guardado. Para eliminar el historial, el registro y la memoria, cierra Torvis y borra su carpeta: <code>~/.local/state/torvis</code> en Linux o <code>%LOCALAPPDATA%\torvis</code> en Windows, donde también están las voces.</li>
 <li>Lo que ya recibió la IA o la voz en la nube se borra en ese servicio.</li>
 </ol>
 
